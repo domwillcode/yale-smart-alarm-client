@@ -257,22 +257,19 @@ trio = ["trio (>=0.32.0)"]
 
 [[package]]
 name = "aresponses"
-version = "3.0.0"
+version = "3.1.0"
 description = "Asyncio response mocking. Similar to the responses library used for 'requests'"
 optional = false
-python-versions = ">=3.7"
+python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "aresponses-3.0.0-py3-none-any.whl", hash = "sha256:8093ab4758eb4aba91c765a50295b269ecfc0a9e7c7158954760bc0c23503970"},
-    {file = "aresponses-3.0.0.tar.gz", hash = "sha256:8731d0609fe4c954e21f17753dc868dca9e2e002b020a33dc9212004599b11e7"},
+    {file = "aresponses-3.1.0-py3-none-any.whl", hash = "sha256:007679394525aeaef895a92441db781797ab011912ef9ac2a5e409127c74aaa2"},
+    {file = "aresponses-3.1.0.tar.gz", hash = "sha256:97d0f5f079e9dc8099c120243f424cc46f467949cac3ad5147d6cc20a9fff650"},
 ]
 
 [package.dependencies]
-aiohttp = [
-    {version = ">=3.7.0,<3.8.dev0 || >=3.9.dev0", markers = "python_version >= \"3.12\""},
-    {version = ">=3.7.0", markers = "python_version >= \"3.10\" and python_version < \"3.12\""},
-]
-pytest-asyncio = {version = ">=0.17.0", markers = "python_version >= \"3.7\""}
+aiohttp = ">=3.9"
+pytest-asyncio = ">=0.23"
 
 [[package]]
 name = "ast-serialize"
@@ -2297,7 +2294,7 @@ description = "C parser in Python"
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
-markers = "implementation_name != \"PyPy\" and platform_python_implementation != \"PyPy\""
+markers = "platform_python_implementation != \"PyPy\" and implementation_name != \"PyPy\""
 files = [
     {file = "pycparser-3.12-py3-none-any.whl", hash = "sha256:a076f3f489b39b43ed13563a1dafe42447445bec2e294154ec5c57fcdda4c85e"},
     {file = "pycparser-3.12.tar.gz", hash = "sha256:f03387877eab82ce01bbdfd0ba7252ee55a90b1c708d5129e2ce915475cf1db6"},
@@ -3310,4 +3307,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11"
-content-hash = "353bf12384457a822c5c5b79da008f45fbfbab6497b4c264458c4af4752d32da"
+content-hash = "cb43078585c610348aeacc6f5426282558b297986c1e2ba738738a72708ddc08"
