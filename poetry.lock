@@ -257,14 +257,14 @@ trio = ["trio (>=0.32.0)"]
 
 [[package]]
 name = "aresponses"
-version = "3.1.0"
+version = "3.2.0"
 description = "Asyncio response mocking. Similar to the responses library used for 'requests'"
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
 files = [
-    {file = "aresponses-3.1.0-py3-none-any.whl", hash = "sha256:007679394525aeaef895a92441db781797ab011912ef9ac2a5e409127c74aaa2"},
-    {file = "aresponses-3.1.0.tar.gz", hash = "sha256:97d0f5f079e9dc8099c120243f424cc46f467949cac3ad5147d6cc20a9fff650"},
+    {file = "aresponses-3.2.0-py3-none-any.whl", hash = "sha256:25cf8ba84d1ec192742c4661b17878f84d943b731a5674ab8ea925cf51453c78"},
+    {file = "aresponses-3.2.0.tar.gz", hash = "sha256:b73c70dabf1b57aebbf329e4ec3cf97ccea4c9e0acc7870a4be0b98a64fdf278"},
 ]
 
 [package.dependencies]
@@ -3308,4 +3308,4 @@ propcache = ">=0.2.1"
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.11"
-content-hash = "90b3516f4949bef602b581fd23bebffc40bdc1aad11c3e58ac2361f739758c1c"
+content-hash = "207717a3af9e0d00d64cfe075a8debd2b58661f66ef3205256aa4d1a04030be9"
